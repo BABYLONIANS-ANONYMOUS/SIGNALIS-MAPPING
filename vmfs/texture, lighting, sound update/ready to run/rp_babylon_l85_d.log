@@ -59806,3 +59806,348 @@ Total triangle count: 91359
 Writing h:\gmod\map\decompiled\ready to run\rp_babylon_l85_d.bsp
 41 seconds elapsed
 
+
+
+
+materialPath: H:\SteamLibrary\steamapps\common\GarrysMod\garrysmod\materials
+Loading H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.vmf
+Patching WVT material: maps/rp_babylon_l85_d/nature/blendtoxictoxic004a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 764 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (1)
+writing H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (2953031 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 10996 texinfos to 6749
+Reduced 985 texdatas to 893 (50647 bytes to 47101)
+Writing H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+14 seconds elapsed
+
+
+
+32 threads
+reading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+reading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.prt
+4521 portalclusters
+9529 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 1698 visible clusters (0.30%)
+Total clusters visible: 559478
+Average clusters visible: 123
+Building PAS...
+Average clusters audible: 279
+visdatasize:533526  compressed from 5135856
+writing h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1080.000000 13216.000000 330.000000)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1280.000000 13776.000000 329.000000)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1480.000000 13608.000000 329.000000)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1280.000000 13408.000000 332.161011)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1080.000000 13608.000000 332.161011)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1787.900024 13807.000000 323.260986)
+light has _fifty_percent_distance of 65.000000 but _zero_percent_distance of 0.000000 @ (-1610.000000 13860.599609 323.423004)
+BuildFacelights:     0...1..
+WARNING: Too many light styles on a face at (1452.000000, 9300.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9556.000000, 217.000000)
+.
+WARNING: Too many light styles on a face at (1449.000000, 9480.000000, 248.000000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9240.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1692.000000, 9303.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1500.000000, 9303.000000, 248.500000)
+
+WARNING: Too many light styles on a face at (1732.000000, 9559.000000, 248.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9303.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9262.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1608.000000, 9303.000000, 320.500000)
+2...3..
+WARNING: Too many light styles on a face at (1452.000000, 9208.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1592.000000, 9130.000000, 320.000000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9208.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9160.000000, 304.000000)
+.4...5...6...7..
+WARNING: Too many light styles on a face at (4052.000000, -14216.000000, -6015.000000)
+
+WARNING: Too many light styles on a face at (2829.157227, -13522.342773, -6015.000000)
+.8...9...
+WARNING: Too many light styles on a face at (1500.000000, 9306.000000, 308.500000)
+10 (16)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 1335648934, max 4293
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (2)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.3901 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (8)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                 226/4096        10848/196608   ( 5.5%) 
+brushes               8422/65535      101064/786420   (12.9%) 
+brushsides           59373/655350     474984/5242800  ( 9.1%) 
+planes               27040/65536      540800/1310720  (41.3%) 
+vertexes             56870/65536      682440/786432   (86.8%) VERY FULL!
+nodes                13605/65536      435360/2097152  (20.8%) 
+texinfos              6749/16384      485928/1179648  (41.2%) 
+texdata                893/8192        28576/262144   (10.9%) 
+dispinfos               12/0            2112/0        ( 0.0%) 
+disp_verts             972/0           19440/0        ( 0.0%) 
+disp_tris             1536/0            3072/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples       20248/0           20248/0        ( 0.0%) 
+faces                34958/65536     1957648/3670016  (53.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces            13373/65536      748888/3670016  (20.4%) 
+leaves               13832/65536      442624/2097152  (21.1%) 
+leaffaces            39996/65536       79992/131072   (61.0%) 
+leafbrushes          16414/65536       32828/131072   (25.0%) 
+areas                   12/1024           96/8192     ( 1.2%) 
+surfedges           214827/512000     859308/2048000  (42.0%) 
+edges               129913/256000     519652/1024000  (50.7%) 
+LDR worldlights       2076/8192       182688/720896   (25.3%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips           3336/32768       33360/327680   (10.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         57012/65536      114024/131072   (87.0%) VERY FULL!
+cubemapsamples         281/1024         4496/16384    (27.4%) 
+overlays                 9/8192         3168/2883584  ( 0.1%) 
+LDR lightdata         [variable]    217126712/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      533526/16777216 ( 3.2%) 
+entdata               [variable]     1754983/4194304  (41.8%) 
+LDR ambient table    13832/65536       55328/262144   (21.1%) 
+HDR ambient table    13832/65536       55328/262144   (21.1%) 
+LDR leaf ambient     22041/65536      617148/1835008  (33.6%) 
+HDR leaf ambient     13832/65536      387296/1835008  (21.1%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]      347378/0        ( 0.0%) 
+static prop count     4252/16384           0/0        (26.0%) 
+pakfile               [variable]    21202574/0        ( 0.0%) 
+physics               [variable]     2953031/4194304  (70.4%) 
+physics terrain       [variable]        2318/1048576  ( 0.2%) 
+
+Level flags = 0
+
+Total triangle count: 91359
+Writing h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+44 seconds elapsed
+
+
+
+
+materialPath: H:\SteamLibrary\steamapps\common\GarrysMod\garrysmod\materials
+Loading H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.vmf
+Patching WVT material: maps/rp_babylon_l85_d/nature/blendtoxictoxic004a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 764 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (1)
+writing H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (2953031 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 10996 texinfos to 6749
+Reduced 985 texdatas to 893 (50647 bytes to 47101)
+Writing H:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+14 seconds elapsed
+
+
+
+32 threads
+reading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+reading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.prt
+4521 portalclusters
+9529 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 1700 visible clusters (0.30%)
+Total clusters visible: 559478
+Average clusters visible: 123
+Building PAS...
+Average clusters audible: 279
+visdatasize:533526  compressed from 5135856
+writing h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+BuildFacelights:     0...1..
+WARNING: Too many light styles on a face at (1452.000000, 9300.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9556.000000, 217.000000)
+.
+WARNING: Too many light styles on a face at (1449.000000, 9480.000000, 248.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9303.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1608.000000, 9303.000000, 320.500000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9262.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1500.000000, 9303.000000, 248.500000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9240.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1732.000000, 9559.000000, 248.000000)
+
+WARNING: Too many light styles on a face at (1692.000000, 9303.000000, 304.000000)
+2...3..
+WARNING: Too many light styles on a face at (1452.000000, 9208.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9208.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9160.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1592.000000, 9130.000000, 320.000000)
+.4...5...6...7..
+WARNING: Too many light styles on a face at (4052.000000, -14216.000000, -6015.000000)
+
+WARNING: Too many light styles on a face at (2829.157227, -13522.342773, -6015.000000)
+.8...9...
+WARNING: Too many light styles on a face at (1500.000000, 9306.000000, 308.500000)
+10 (16)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 1335648934, max 4293
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (2)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.4226 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (9)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                 226/4096        10848/196608   ( 5.5%) 
+brushes               8422/65535      101064/786420   (12.9%) 
+brushsides           59373/655350     474984/5242800  ( 9.1%) 
+planes               27040/65536      540800/1310720  (41.3%) 
+vertexes             56870/65536      682440/786432   (86.8%) VERY FULL!
+nodes                13605/65536      435360/2097152  (20.8%) 
+texinfos              6749/16384      485928/1179648  (41.2%) 
+texdata                893/8192        28576/262144   (10.9%) 
+dispinfos               12/0            2112/0        ( 0.0%) 
+disp_verts             972/0           19440/0        ( 0.0%) 
+disp_tris             1536/0            3072/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples       20248/0           20248/0        ( 0.0%) 
+faces                34958/65536     1957648/3670016  (53.3%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces            13373/65536      748888/3670016  (20.4%) 
+leaves               13832/65536      442624/2097152  (21.1%) 
+leaffaces            39996/65536       79992/131072   (61.0%) 
+leafbrushes          16414/65536       32828/131072   (25.0%) 
+areas                   12/1024           96/8192     ( 1.2%) 
+surfedges           214827/512000     859308/2048000  (42.0%) 
+edges               129913/256000     519652/1024000  (50.7%) 
+LDR worldlights       2076/8192       182688/720896   (25.3%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips           3336/32768       33360/327680   (10.2%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         57012/65536      114024/131072   (87.0%) VERY FULL!
+cubemapsamples         281/1024         4496/16384    (27.4%) 
+overlays                 9/8192         3168/2883584  ( 0.1%) 
+LDR lightdata         [variable]    217126712/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      533526/16777216 ( 3.2%) 
+entdata               [variable]     1755026/4194304  (41.8%) 
+LDR ambient table    13832/65536       55328/262144   (21.1%) 
+HDR ambient table    13832/65536       55328/262144   (21.1%) 
+LDR leaf ambient     22040/65536      617120/1835008  (33.6%) 
+HDR leaf ambient     13832/65536      387296/1835008  (21.1%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]      347378/0        ( 0.0%) 
+static prop count     4252/16384           0/0        (26.0%) 
+pakfile               [variable]    21202574/0        ( 0.0%) 
+physics               [variable]     2953031/4194304  (70.4%) 
+physics terrain       [variable]        2318/1048576  ( 0.2%) 
+
+Level flags = 0
+
+Total triangle count: 91359
+Writing h:\gmod\map\vmfs\texture, lighting, sound update\ready to run\rp_babylon_l85_d.bsp
+43 seconds elapsed
+
