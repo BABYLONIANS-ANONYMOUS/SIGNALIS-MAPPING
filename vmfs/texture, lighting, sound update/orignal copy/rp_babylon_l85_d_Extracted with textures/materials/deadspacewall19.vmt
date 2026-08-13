@@ -1,0 +1,12 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "deadspacewall19"
+	"$surfaceprop" "metal"
+
+	"$bumpmap" "deadspacewall19_normal"
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[1 1 1]"
+	"$envmapcontrast" 1
+	"$normalmapalphaenvmapmask" 1
+
+}

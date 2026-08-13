@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+"$basetexture" "custom/Signalus_Poster_Small_2"
+$translucent 1
+$decal 1
+$decalscale ".05"
+}

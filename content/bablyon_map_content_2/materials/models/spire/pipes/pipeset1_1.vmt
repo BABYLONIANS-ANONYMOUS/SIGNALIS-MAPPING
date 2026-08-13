@@ -1,0 +1,22 @@
+"vertexlitgeneric"
+{
+	"$baseTexture" "models/spire/pipes/pipeset1_1"
+//	"$bumpmap" "models/shared/n_flat"
+	"$bumpmap" "models/spire/pipes/pipeset1_1_normal"
+	"$envmaptint" "[ .5 .5 .5 ]"
+	"$surfaceprop" "metal"
+//	"$nocull" 1
+	"$model" 1
+//	"$selfillum" 1	
+
+	"$phong" "1"
+	"$phongexponent" 10
+///	"$phongexponenttexture" "models/spire/pipeset1_1_exp"
+	"$phongboost" "10"	
+	"$phongfresnelranges"	"[0.5 1 3]"
+	
+}
+
+
+
+

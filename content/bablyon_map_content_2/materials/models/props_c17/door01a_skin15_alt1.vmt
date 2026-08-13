@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_c17/door01a_skin15_alt1"
+	$selfillummask "models/props_c17/door01a_skin15_mask"
+	$selfillum 1
+	
+	"$detail" "detail\metal_detail_01"
+	"$detailscale" "4.0"
+	"$detailblendfactor" .8
+	"$detailblendmode" "0"
+}

@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture"		"pk02/pk02_rock01_C"
+	"$bumpmap"		"pk02/pk02_rock01_N"
+	"%tooltexture"		"pk02/pk02_rock01_sand01_blend"
+	"$surfaceprop"		"rock"
+}

@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/GREYMETAL_LABWALL_02B.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c600_12936_265"
+	}
+}

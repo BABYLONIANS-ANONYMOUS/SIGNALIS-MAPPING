@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/METAL/BA_ELEVATOR0000_03D.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c1088_1152_-1238"
+	}
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"signalis/terminals"
+	"$envmap"		"env_cubemap"
+	"$normalmapalphaenvmapmask"		"1"
+	"$model"		"1"
+}

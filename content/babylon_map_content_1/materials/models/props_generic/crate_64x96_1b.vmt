@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"		"models\props_generic/crate_64x96_1b_diffuse"
+	"$bumpmap"			"models\props_generic/crate_64x96_1b_normal"
+	
+//	"$basemapalphaphongmask"	"1"	
+	
+	"$phong" "1"
+	"$phongexponent" "20"
+	"$phongboost"	"1.5"
+	"$phongfresnelranges"	"[0.2 0.8 2]"
+	"$surfaceprop" "wood"
+
+	"%keywords" "bms, Andrea"
+    "$model" 1
+}

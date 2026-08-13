@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/PK02/PK02_WALL03B.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/rp_cuntor-13/c0_0_0"
+	}
+}

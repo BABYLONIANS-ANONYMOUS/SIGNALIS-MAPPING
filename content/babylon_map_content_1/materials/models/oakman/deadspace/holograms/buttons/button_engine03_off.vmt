@@ -1,0 +1,39 @@
+"UnlitGeneric"
+{
+	$basetexture "models/oakman/deadspace/holograms/buttons/button_engine03_off"
+	$translucent 1
+	$model 1
+
+	$detail "models/oakman/deadspace/scanlines"
+	$detailscale 0.5
+	$detailblendfactor 1
+	$detailblendmode 1
+
+	$tmp "0.0"
+
+	Proxies
+	{
+		UniformNoise
+		{
+			resultVar	$tmp
+			minVal	0.9
+			maxVal	1
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$detailtexturetransform"
+			"texturescrollrate" 5
+			"texturescrollangle" 1
+		}
+		Equals
+		{
+			srcVar1 "$tmp"
+			resultVar "$alpha"
+		}
+
+ 	}
+}
+
+
+
+

@@ -1,0 +1,21 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/deadspace/ds_door01_Albedo"
+	$bumpmap "models/oakman/deadspace/ds_door01_Normal"
+	$surfaceprop Metal
+	$model 1
+
+	$normalmapalphaenvmapmask 1
+	"$envmap" "env_cubemap"
+	"$envmapsaturation" "1"
+	"$envmapcontrast" "1"
+	"$envmaptint" "[.5 .5 .5]"
+
+	// Phong Schtuff
+	"$phong" "0"
+	"$phongexponent" "10"
+	"$phongboost" "1"
+	"$phongfresnelranges"	"[0.0 0.6 1.6]"
+	"$phongalbedotint" "1"
+
+}

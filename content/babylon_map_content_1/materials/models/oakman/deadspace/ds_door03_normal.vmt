@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "gmod/texture downloading/ds_door03_normal"
+	"$translucent" 1
+}

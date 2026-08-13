@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/deadspace/ds_lamp_light01"
+	$surfaceprop glass
+
+	$model 1
+}

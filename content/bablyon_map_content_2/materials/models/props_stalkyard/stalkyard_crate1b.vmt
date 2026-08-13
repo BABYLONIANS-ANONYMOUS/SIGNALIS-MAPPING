@@ -1,0 +1,23 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"models\props_stalkyard\stalkyard_crate1b"
+	"$bumpmap"	"models\props_stalkyard\stalkyard_crate1_norm"
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[.04 .04 .04]"
+
+	"$normalalphaenvmapmask" 1	
+	"%keywords" "bms"
+
+// Phong Schtuff
+"$phong" "1"
+"$phongexponent" "3"
+"$phongboost" "5"
+"$phongfresnelranges"	"[0.2 0.8 1.6]"
+"$phongalbedotint" "1"
+
+
+// Rim lighting parameters
+"$rimlight" "1"
+"$rimlightexponent" "25"
+"$rimlightboost" "0.5"
+}

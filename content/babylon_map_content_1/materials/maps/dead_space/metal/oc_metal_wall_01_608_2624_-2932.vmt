@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/METAL/OC_METAL_WALL_01.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c608_2624_-2932"
+	}
+}

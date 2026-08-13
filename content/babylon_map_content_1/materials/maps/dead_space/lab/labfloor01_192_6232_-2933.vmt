@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/LABFLOOR01.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c192_6232_-2933"
+	}
+}

@@ -1,0 +1,20 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"xen/xen_swamp_grass_02a_diff"
+	"$bumpmap" 	"xen/xen_swamp_grass_02a_normal"
+	"$normalmapalphaenvmapmask" "1"
+
+	"$surfaceprop" 	"mud"
+
+	"$envmap" 	"env_cubemap"
+	"$envmaptint" 	"[.25 .3 .2]"
+	"$envmapsaturation" "1"
+		
+	"$phong" "1"
+	"$phongexponent" "7"
+	"$phongboost" "1"
+	"$phongfresnelranges"	"[.2 .6 1.8]"
+	"$phongalbedotint" "1"
+		
+	"%keywords" 			"bms, Jenn0, xen"
+}

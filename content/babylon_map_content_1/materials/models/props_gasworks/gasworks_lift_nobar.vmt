@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "gasworks/gasworks_lift_nobar"
+    "$surfaceprop" "metal"
+    "$bumpmap" "gasworks/gasworks_lift_nobar_normal"
+
+	$detail detail\bm_rustymetal_detail_02b
+        $detailscale 3
+        $detailblendfactor .36
+        $detailblendmode 0
+	"%keywords" "bms"
+    "$model" 1
+}

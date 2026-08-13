@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/LABFLOOR02_FROSTY.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c1168_4000_-2955"
+	}
+}

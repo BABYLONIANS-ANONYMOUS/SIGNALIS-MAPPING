@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/decals/Mynahdecal"
+	$translucent 1
+	$decal 1
+	$decalscale ".05"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\props_industrial\blast_door_switch"
+    "$model" 1
+
+}

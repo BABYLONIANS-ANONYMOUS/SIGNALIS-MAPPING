@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/C2A4X_LABBOARD9.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c696_5056_-2997"
+	}
+}

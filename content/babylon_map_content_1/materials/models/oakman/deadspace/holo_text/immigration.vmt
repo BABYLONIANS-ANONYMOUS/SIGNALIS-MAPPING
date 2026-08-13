@@ -1,0 +1,26 @@
+"UnlitGeneric"
+{
+	$basetexture "models/oakman/deadspace/holo_text/immigration"
+	$translucent 1
+	$model 1
+
+	$tmp "0.0"
+
+	Proxies
+	{
+		UniformNoise
+		{
+			resultVar $tmp
+			minVal 0.9
+			maxVal 1
+		}
+		Equals
+		{
+			srcVar1 "$tmp"
+			resultVar "$alpha"
+		}
+	}
+
+}
+
+

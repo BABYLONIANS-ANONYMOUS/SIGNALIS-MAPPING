@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+	$basetexture "oakman/misc/infidels"
+	$decal 1
+	$decalscale 0.4
+	$translucent 1
+}

@@ -1,0 +1,13 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/deadspace/ds_sofa01_Albedo"
+	$bumpmap "models/oakman/deadspace/ds_sofa01_Normal"
+	$surfaceprop Metal
+	$model 1
+
+	$phong 1
+	$phongexponent		256			// either/or
+	$phongfresnelranges	"[0.05 0.45 1]"
+	$phongboost		1.0
+
+}

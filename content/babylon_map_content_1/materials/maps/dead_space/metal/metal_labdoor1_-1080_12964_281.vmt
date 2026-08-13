@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/METAL/METAL_LABDOOR1.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-1080_12964_281"
+	}
+}

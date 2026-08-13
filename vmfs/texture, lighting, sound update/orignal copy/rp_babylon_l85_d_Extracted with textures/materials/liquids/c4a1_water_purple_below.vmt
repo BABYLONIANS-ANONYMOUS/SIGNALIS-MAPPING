@@ -1,0 +1,20 @@
+"Water"
+{
+	"%keywords" "bms"
+	"%tooltexture" "dev/water_normal"
+	"%compilewater" 1
+
+	"$reflectentities" 0
+	"$refracttexture" "_rt_WaterRefraction"
+	"$refractamount" "0.5"
+	"$refracttint" "[1.0 1.0 1.0]"
+	"$scale" "[1 1]"
+	"$surfaceprop" "water"
+	"$bumpframe" "0"
+	"$fogenable" 1
+	"$fogcolor" "{37 86 139}"
+	"$fogstart" -2500
+	"$fogend" 4000
+	"$abovewater" 0	
+	"$underwateroverlay" "effects/water_warp01"
+}

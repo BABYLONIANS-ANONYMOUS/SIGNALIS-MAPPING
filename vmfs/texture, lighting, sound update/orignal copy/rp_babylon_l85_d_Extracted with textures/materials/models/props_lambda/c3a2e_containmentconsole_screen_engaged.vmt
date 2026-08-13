@@ -1,0 +1,16 @@
+"UnLitGeneric"
+{
+	"$basetexture" "models/props_lambda/c3a2e_containmentconsole_screen_engaged"
+
+	"$model" "1"
+
+"Proxies" 
+{ 
+"AnimatedTexture" 
+{ 
+"animatedTextureVar" "$basetexture" 
+"animatedTextureFrameNumVar" "$frame" 
+"animatedTextureFrameRate" "1" 
+}
+}
+}

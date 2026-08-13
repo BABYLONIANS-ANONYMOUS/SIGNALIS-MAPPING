@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"glass\offwndwb"
+	"$translucent"		"1"
+	"$nocull"		"1"
+	"$envmap"		"env_cubemap"
+	"$envmapmask"		"glass\offwndwb_ref"
+	"$crackmaterial"		"glass\offwndwb_break"
+	"$model"		"1"
+}

@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/PK02/PK02_FLOOR07.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c128_5272_-2997"
+	}
+}

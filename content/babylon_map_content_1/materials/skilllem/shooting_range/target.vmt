@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "skilllem/shooting_range/Target"
+	"$surfaceprop" "wood"
+}

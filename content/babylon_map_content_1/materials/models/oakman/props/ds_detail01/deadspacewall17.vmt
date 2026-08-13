@@ -1,0 +1,5 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "oakman/deadspace/ds_panel03_Albedo"
+	"$surfaceprop" "metal"
+}

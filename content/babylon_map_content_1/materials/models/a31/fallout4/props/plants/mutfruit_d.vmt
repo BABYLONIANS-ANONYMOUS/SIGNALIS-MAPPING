@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/A31/Fallout4/Props/Plants/MutFruit_D"
+	"$bumpmap" "models/A31/Fallout4/Props/Plants/MutFruit_N"
+    "$phongexponent" "33"
+    "$phongalbedotint "1
+    "$phong" "1" 
+    "$phongboost" "0.1" 
+    "$phongfresnelranges" "[0.2 0.2 2]"
+}

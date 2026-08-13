@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/wheatleymodels/ai_lever_01_sheet"
+
+	"$envmap" 			"env_cubemap"
+	"$envmaptint" 			"[ .008 .008 .008 ]"
+}

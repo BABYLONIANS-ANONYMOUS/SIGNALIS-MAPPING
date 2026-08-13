@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/bridge_logs_Albedo"
+	$bumpmap "models/oakman/bridge_logs_Normal"
+	$surfaceprop Wood
+
+	$detail "models/oakman/bridge_logs_Roughness"
+}

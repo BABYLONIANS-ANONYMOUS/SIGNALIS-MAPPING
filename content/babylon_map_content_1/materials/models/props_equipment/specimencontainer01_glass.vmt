@@ -1,0 +1,16 @@
+VertexLitGeneric
+{
+	$baseTexture models\props_equipment\specimencontainer01
+	$bumpMap models\props_equipment\specimencontainer01_normal
+	
+	$additive 1
+	
+	$envMap env_cubemap
+	$envMapFresnel 1
+	
+	$phong 1
+	$phongExponent 8
+	$phongBoost 3
+	$phongFresnelRanges "[0.3 0.6 1]"
+    "$model" 1
+}

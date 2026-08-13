@@ -1,0 +1,31 @@
+//"EDITOR_SHADER"
+"VertexLitGeneric"
+{
+"$SHADERNAME" "model_standard"
+
+"$basetexture" "models\props_blueshift\bs_prototype\bs_proto_teleporter_top_structure"
+"$bumpmap" "models\props_blueshift\bs_prototype\bs_proto_teleporter_top_structure_normal"
+
+//metal
+"$normalmapalphaenvmapmask" "1"
+"$envmap" "env_cubemap"
+"$envmaptint" "[.5 .44 .2]"
+//"$envmapfalloff" "1"
+
+"$phong" "1"
+//"$phongexponent" "10"
+"$phongexponenttexture" "models\props_blueshift\bs_prototype\bs_proto_teleporter_top_structure_exponent"
+//"$PhongWarpTexture"	"models\props_am\am_ams_phongwarp" //SCREW THIS DYNAMIC VOLUME CONTROL. WE'RE DOING IT WITH META CONTROLING WITHIN MAP LIGHTING INSTEAD!
+"$phongboost" "3"
+"$phongfresnelranges"	"[.35 .15 .35]"
+"$phongalbedotint" "1"
+
+"$lightwarptexture"	"models\props_am\am_ams_lightwarp"
+
+// Rim lighting parameters
+"$rimlight" "1"
+"$rimlightexponent" "25"
+"$rimlightboost" "0.7"
+
+}
+

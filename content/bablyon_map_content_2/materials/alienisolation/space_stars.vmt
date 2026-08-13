@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "alienisolation/space_stars"
+	"%keywords" 	"ai"
+	$selfillum 1
+}

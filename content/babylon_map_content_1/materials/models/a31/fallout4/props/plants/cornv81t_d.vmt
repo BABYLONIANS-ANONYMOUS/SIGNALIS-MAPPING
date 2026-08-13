@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/A31/Fallout4/Props/Plants/CornV81_D"
+	"$bumpmap" "models/A31/Fallout4/Props/Plants/Corn01_N"
+	"$alphatest" 1
+	"$nocull" 1
+}

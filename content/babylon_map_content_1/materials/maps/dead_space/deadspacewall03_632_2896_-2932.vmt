@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/DEADSPACEWALL03.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c632_2896_-2932"
+	}
+}

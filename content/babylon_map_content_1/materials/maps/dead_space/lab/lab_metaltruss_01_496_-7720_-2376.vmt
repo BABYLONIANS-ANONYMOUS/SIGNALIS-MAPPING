@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/LAB_METALTRUSS_01.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c496_-7720_-2376"
+	}
+}

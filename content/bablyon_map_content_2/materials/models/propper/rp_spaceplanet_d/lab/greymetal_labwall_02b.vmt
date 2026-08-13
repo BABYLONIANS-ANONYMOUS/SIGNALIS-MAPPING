@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"		"lab\greymetal_labwall_02b"
+	"$ssbump"		"1"
+	"$normalmapalphaenvmapmask"		"1"
+	"$envmaptint"		"[ .3 .3 .3 ]"
+	"$envmap"		"env_cubemap"
+	"$detail"		"detail\bm_metal_detail_01"
+	"$detailscale"		"7"
+	"$detailblendfactor"		"0.800000"
+	"$detailblendmode"		"0"
+	"%keywords"		"bms, Jenn0"
+	"$model"		"1"
+}

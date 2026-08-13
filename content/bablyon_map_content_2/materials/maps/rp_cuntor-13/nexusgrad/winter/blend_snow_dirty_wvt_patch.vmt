@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture"		"nexusgrad/winter/snow_dirty"
+	"$bumpmap"		"nexusgrad/winter/snow_dirty_bump"
+	"$surfaceprop"		"snow"
+}

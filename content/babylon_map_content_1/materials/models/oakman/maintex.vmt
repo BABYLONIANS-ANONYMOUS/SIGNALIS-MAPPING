@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/T_Fountain_Albedo"
+	$bumpmap "models/oakman/T_Fountain_Normal"
+	$surfaceprop Concrete
+}

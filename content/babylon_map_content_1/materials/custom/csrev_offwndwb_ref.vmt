@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/oakman/deadspace/tram/csrev_offwndwb_ref"
+	"$translucent" 1
+}

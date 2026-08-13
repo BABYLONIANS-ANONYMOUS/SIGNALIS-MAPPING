@@ -1,0 +1,9 @@
+LightmappedGeneric
+{
+	"$basetexture"	"custom\customWhiteWall"
+	"$envmap" "env_cubemap"
+	"$bumpmap" "custom\customDarkWall_normal"
+	"$normalmapalphaenvmapmask" "1"
+	"$surfaceprop" "concrete"
+
+}

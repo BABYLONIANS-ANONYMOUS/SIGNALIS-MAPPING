@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/ui_overlay_equipitemyes"
+	"$translucent" 1
+$decal 0
+$decalscale ".15"
+}

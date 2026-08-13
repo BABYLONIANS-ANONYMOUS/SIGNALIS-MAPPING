@@ -1,0 +1,16 @@
+"vertexlitgeneric"
+{
+	$basetexture "zbx_materials/plasterwall_plain"
+	$surfaceprop plaster
+	"$bumpmap" "zbx_materials/plasterwall_plain_ssbump"
+	$ssbump 1
+	"$envmapsaturation" 1
+	"$envmapcontrast" 1
+
+	$detail "zbx_materials/concrete_01"
+	$detailscale 3
+	$detailblendfactor 0.3	
+	$detailblendmode 0
+	
+}
+

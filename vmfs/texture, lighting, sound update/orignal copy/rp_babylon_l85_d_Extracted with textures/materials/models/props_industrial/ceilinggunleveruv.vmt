@@ -1,0 +1,24 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" 					"models\props_industrial\ceilinggunleveruv"
+	"$bumpmap" 						"models\props_industrial\ceilinggunlevernormal"
+	"$model"						"1"
+	"$surfaceprop"					"metal"
+
+	"$envmap"						"env_cubemap"
+	"$normalmapalphaenvmapmask"		"1"	
+   	"$envmaptint"					"[.2 .2 .2]"
+	"$envmapsaturation"				"0.15"
+
+	"$phong" 						"1"
+	"$phongexponent"				"80"
+	"$phongboost" 					"2"
+	"$phongfresnelranges"			"[0.2 .5 1.6]"
+	"$phongalbedotint" 				"1"
+	"$PhongWarpTexture"				"models\props_am\am_ams_phongwarp"
+
+	// Rim lighting parameters
+	"$rimlight" 					"1"
+	"$rimlightexponent" 			"25"
+	"$rimlightboost" 				"0.25"
+}

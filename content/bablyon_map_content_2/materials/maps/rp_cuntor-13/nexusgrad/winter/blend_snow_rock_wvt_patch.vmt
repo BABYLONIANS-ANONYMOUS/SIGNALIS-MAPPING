@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture"		"exor/ground_stones03"
+	"$bumpmap"		"exor/ground_stones02_normal"
+	"$surfaceprop"		"rock"
+}

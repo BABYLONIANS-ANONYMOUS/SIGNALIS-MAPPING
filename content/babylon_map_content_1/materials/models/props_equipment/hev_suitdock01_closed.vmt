@@ -1,0 +1,19 @@
+VertexLitGeneric
+{
+	$baseTexture models\props_equipment\hev_suitdock01
+	$bumpMap models\props_equipment\hev_suitdock01_normal
+	"$model" 	1
+	
+	$phong 1
+	$phongExponent 18
+	$phongBoost 2
+	$phongFresnelRanges "[0.3 0.6 1]"
+	
+	$emissiveBlendEnabled 1
+	$emissiveBlendTexture vgui\white
+	$emissiveBlendBaseTexture models\props_equipment\hev_suitdock01_emissivemask
+	$emissiveBlendFlowTexture vgui\white
+	$emissiveBlendStrength 1
+	$emissiveBlendTint "{136 8 8}"
+	$emissiveBlendScrollVector "[0 0]"
+}

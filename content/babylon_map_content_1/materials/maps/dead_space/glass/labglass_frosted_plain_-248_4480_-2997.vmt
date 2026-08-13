@@ -1,0 +1,9 @@
+"patch"
+{
+	"include"		"materials/GLASS/LABGLASS_FROSTED_PLAIN.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-248_4480_-2997"
+		"$crackmaterial"		"maps/dead_space/lab/labglasswindowbreak070b_-248_4480_-2997"
+	}
+}

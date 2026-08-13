@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" 				"models/props_am/am_media_light_off"
+
+	"%keywords" 				"wallworm"
+    
+	"$model" 					"1"
+}

@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/OAKMAN/DEADSPACE/DS_PANEL02.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c1472_11028_272"
+	}
+}

@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+	$baseTexture models\props_equipment\hev_suitdock01_glass
+	$bumpMap models\props_equipment\hev_suitdock01_glass_normal
+	
+	$phong 1
+	$phongExponent 26
+	$phongBoost 4
+	$phongFresnelRanges "[0.25 0.5 1]"
+	$additive 1
+    "$model" 1
+}

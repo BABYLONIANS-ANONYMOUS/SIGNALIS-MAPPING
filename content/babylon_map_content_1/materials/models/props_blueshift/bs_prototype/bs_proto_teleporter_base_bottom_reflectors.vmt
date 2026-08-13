@@ -1,0 +1,34 @@
+//"EDITOR_SHADER"
+"VertexLitGeneric"
+{
+	"$basetexture" "models\props_blueshift\bs_prototype\bs_proto_teleporter_base_bottom"
+	"$bumpmap" "models\props_blueshift\bs_prototype\bs_proto_teleporter_base_bottom_normal"
+
+
+	//"$basealphaenvmapmask" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.1 .1 .8]"
+	"$envmapcontrast" .5
+
+	"$phong" "1"
+	"$phongexponent" "60" 
+	"$phongexponenttexture" "models\props_blueshift\bs_prototype\bs_proto_teleporter_base_bottom_exponent"
+	"$phongtint" "[.15 .3 .85]"
+	"$halflambert "1
+	"$phongboost" "15"
+	"$phongfresnelranges"	"[.3 2.7 1.35]"
+	"$phongalbedotint" "1"
+
+	"$model" 1
+
+	"$lightwarptexture"	"models\props_am\am_ams_lightwarp"
+
+	// Rim lighting parameters
+	"$rimlight" "1"
+	"$rimlightexponent" "20"
+	"$rimlightboost" "0.5"
+
+
+}
+
+

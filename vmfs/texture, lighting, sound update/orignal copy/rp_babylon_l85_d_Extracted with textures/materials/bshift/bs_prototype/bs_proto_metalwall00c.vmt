@@ -1,0 +1,26 @@
+"LightMappedGeneric"
+{
+	"$SPECMAP_TEXTURE" "bshift\bs_prototype\bs_proto_metalwall00c_spec"
+	"$SPECMAP_MODE" 2
+	
+	"$SPECULARGLOSS" "80"
+	"$SPECULARCOLOR" "[2 2 2]"
+
+	"$baseTexture" "bshift\bs_prototype\bs_proto_metalwall00c"
+	"$bumpmap" "bshift\bs_prototype\bs_proto_metalwall00c_n"
+	"$surfaceprop"  "solidmetal"
+
+	$basetexturetransform "center 1 1 scale 2 2 rotate 0 translate .50 0"
+	$bumptransform  "center 1 1 scale 2 2 rotate 0 translate .50 0"
+
+	"$envmap" "env_cubemap"
+       	 "$normalmapalphaenvmapmask" 1   	
+	"$envmaptint" "[.1 .1 .1]"
+
+        	"$detail" "detail\bm_concrete_detail_04"
+	"$detailscale" "3"
+	"$detailblendfactor" "0.6"
+	"$detailblendmode" "0"
+	
+	"%keywords" "bshift"
+}

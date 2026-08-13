@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/ui_minimenu_bodygreeble2"
+	"$translucent" 1
+$decal 0
+$decalscale ".15"
+}

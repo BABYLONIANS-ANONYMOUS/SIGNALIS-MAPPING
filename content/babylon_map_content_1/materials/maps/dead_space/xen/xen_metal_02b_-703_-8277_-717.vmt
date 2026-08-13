@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/XEN/XEN_METAL_02B.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-703_-8277_-717"
+	}
+}

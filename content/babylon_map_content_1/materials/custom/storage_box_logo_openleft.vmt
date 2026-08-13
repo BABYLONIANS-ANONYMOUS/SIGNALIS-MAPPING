@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/storage_box_logo_openleft"
+	"$translucent" 1
+$decal 0
+$decalscale ".15"
+}

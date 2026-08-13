@@ -1,0 +1,15 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "metal/csrev_prodibeama"
+	"$bumpmap" "metal/csrev_prodibeama_normal"
+	"$surfaceprop" "metal"
+
+	$detail detail\bm_rustymetal_detail_03d
+        $detailscale 2.8
+        $detailblendfactor .8
+        $detailblendmode 0
+	
+	"%keywords" "bms, csrev, andrea"
+    "$model" 1
+
+}

@@ -1,0 +1,24 @@
+"VertexlitGeneric"
+{
+
+	"$basetexture" 					"Metal/metalgrate013a"
+	"$bumpmap"					"bshift/bs_canals/bs_canals_metalgrate013a_n"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.1 .1 .1]"
+	"$envmapcontrast" 0.25
+	"$normalmapalphaenvmapmask" 1
+	"$model" 1
+
+	"$phong" "1"
+	"$phongexponent" "15"
+	"$phongboost" "5"
+	"$phongfresnelranges"	"[0.84 0.75 .41]"
+	"$phongalbedotint" "1"	
+
+
+	"%compilepassbullets" 			"1"
+	"$surfaceprop" 					"metalgrate"
+	"$alphatest" 					"1"
+	"$alphatestreference" 			"0.1"
+}

@@ -1,0 +1,8 @@
+LightmappedGeneric
+{
+	$basetexture "oakman/concrete/T_Snow_Concrete_Floor_Albedo"
+	$bumpmap "oakman/concrete/T_Snow_Concrete_Floor_Normal"
+	$surfaceprop Concrete
+
+	$detail "oakman/concrete/T_Snow_Concrete_Floor_Roughness"
+}

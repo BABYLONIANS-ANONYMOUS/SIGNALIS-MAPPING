@@ -1,0 +1,13 @@
+vertexlitgeneric
+{
+	$basetexture "oakman/deadspace/ds_wall05_albedo"
+	$bumpmap "oakman/deadspace/ds_wall05_normal"
+	$surfaceprop metal
+
+	$normalmapalphaenvmapmask 1
+	"$envmap" "env_cubemap"
+	"$envmapsaturation" "1"
+	"$envmapcontrast" "1"
+	"$envmaptint" "[.6 .6 .6]"
+
+}

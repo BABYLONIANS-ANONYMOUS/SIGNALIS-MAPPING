@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/C1A0_MTL_HEVTRIM.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c2032_-10172_-5032"
+	}
+}

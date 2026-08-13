@@ -1,0 +1,6 @@
+vertexlitgeneric
+{
+$basetexture "wood\milflr002"
+$surfaceprop wood_plank
+"%keywords" "bms, l4d2, morloc, bounce"
+}

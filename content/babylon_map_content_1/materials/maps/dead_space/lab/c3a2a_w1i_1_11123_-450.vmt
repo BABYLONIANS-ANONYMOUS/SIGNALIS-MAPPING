@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/C3A2A_W1I.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c1_11123_-450"
+	}
+}

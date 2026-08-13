@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"signalis/basicLightGrey"
+	"$ssbump"		"1"
+	"$model"		"1"
+}

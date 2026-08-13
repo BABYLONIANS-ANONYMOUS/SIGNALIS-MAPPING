@@ -1,0 +1,11 @@
+"patch"
+{
+	"include"		"materials/lab/labglasswindowbreak070b.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-248_4480_-2997"
+		"Proxies"
+		{
+		}
+	}
+}

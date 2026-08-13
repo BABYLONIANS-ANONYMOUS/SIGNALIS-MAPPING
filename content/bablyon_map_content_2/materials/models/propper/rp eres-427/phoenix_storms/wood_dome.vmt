@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"phoenix_storms/wood_dome"
+	"$envmap"		"env_cubemap"
+	"$normalmapalphaenvmapmask"		"1"
+	"$envmaptint"		"[ .5 .5 .5 ]"
+	"$envmapcontrast"		"1"
+	"$envmapsaturation"		"0.400000"
+	"$model"		"1"
+	"$halflambert"		"1"
+}

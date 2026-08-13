@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_vehicles/forklift01_cables"
+    "$model" 1
+
+}

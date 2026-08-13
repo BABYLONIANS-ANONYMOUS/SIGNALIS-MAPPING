@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/maps/dead_space/liquids/c4a1_water_purple_-703_-8277_-717.vmt"
+	"insert"
+	{
+		"$waterdepth"		"64"
+	}
+}

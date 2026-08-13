@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+"$basetexture" "custom/L85_SEKTORSIGNS_E"
+$translucent 1
+$decal 1
+$decalscale ".05"
+}

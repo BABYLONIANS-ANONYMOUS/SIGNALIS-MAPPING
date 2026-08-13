@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/TILE/BATHROOMFLOOR-BASE.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c1216_8788_-453"
+	}
+}

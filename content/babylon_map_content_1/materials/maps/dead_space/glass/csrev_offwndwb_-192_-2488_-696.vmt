@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/GLASS/CSREV_OFFWNDWB.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-192_-2488_-696"
+	}
+}

@@ -1,0 +1,13 @@
+LightmappedGeneric
+{
+	$basetexture "oakman/deadspace/ds_panel02_Albedo"
+	$bumpmap "oakman/deadspace/ds_panel02_Normal"
+	$surfaceprop Metal
+
+	$normalmapalphaenvmapmask 1
+	"$envmap" "env_cubemap"
+	"$envmapsaturation" "1"
+	"$envmapcontrast" "1"
+	"$envmaptint" "[.6 .6 .6]"
+
+}

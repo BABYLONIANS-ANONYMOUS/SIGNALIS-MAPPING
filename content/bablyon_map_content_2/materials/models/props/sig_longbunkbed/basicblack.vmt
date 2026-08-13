@@ -1,0 +1,8 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "signalis/basicblack"
+	"$bumpmap" "signalis/basicbump"
+	"$ssbump" 1
+	"$surfaceprop" "concrete"
+	
+}

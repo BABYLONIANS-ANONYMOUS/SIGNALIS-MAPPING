@@ -1,0 +1,9 @@
+"vertexlitgeneric"
+{
+	// original shader: basetimeslightmap
+	"$basetexture" "metal/metalwall035a"
+	"$surfaceprop"  "metal"
+
+    "$model" 1
+
+}

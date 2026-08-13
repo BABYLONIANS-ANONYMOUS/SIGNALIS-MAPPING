@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/deadspace/ds_medicaltable_cage"
+	$model 1
+	$translucent 1
+}

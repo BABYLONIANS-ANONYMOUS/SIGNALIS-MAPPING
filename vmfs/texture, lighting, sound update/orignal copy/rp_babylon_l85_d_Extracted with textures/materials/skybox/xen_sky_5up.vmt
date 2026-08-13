@@ -1,0 +1,7 @@
+"Sky"
+{
+$nofog 1
+$ignorez 1
+$basetexture	"skybox/xen_sky_5up"
+$hdrbasetexture	"skybox/xen_sky_5_hdrup"
+}

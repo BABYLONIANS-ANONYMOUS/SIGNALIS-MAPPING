@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/ba_maintCustomDrain"
+	"$surfaceprop" "MetalGrate"
+}

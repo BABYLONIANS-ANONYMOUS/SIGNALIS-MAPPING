@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/WOOD/WALL02.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-672_9384_-704"
+	}
+}

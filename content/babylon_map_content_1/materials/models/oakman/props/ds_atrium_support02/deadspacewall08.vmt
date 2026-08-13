@@ -1,0 +1,11 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "deadspacewall64"
+	"$surfaceprop" "metal"
+
+	"$envmap" "env_cubemap"
+   	"$envmaptint" "[1 1 1]"
+	"$envmapcontrast" 1
+	"$normalmapalphaenvmapmask" 1
+
+}

@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "gasworks/gasworks_metallocker_01b"
+    "$surfaceprop" "metal"
+	$detail detail\bm_rustymetal_detail_02b
+        $detailscale 3
+        $detailblendfactor .36
+        $detailblendmode 0
+	"%keywords" "bms"
+}

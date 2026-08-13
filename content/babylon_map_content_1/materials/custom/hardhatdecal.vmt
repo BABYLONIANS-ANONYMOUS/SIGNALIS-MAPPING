@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+"$basetexture" "custom/hardhatdecal"
+$translucent 1
+$decal 0
+$decalscale ".05"
+}

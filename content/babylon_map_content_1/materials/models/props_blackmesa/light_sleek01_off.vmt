@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" 	"models/props_blackmesa/light_sleek01_off"
+    "$model" 		1
+
+}

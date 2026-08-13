@@ -1,0 +1,5 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "deadspacewall02"
+	"$surfaceprop" "metal"
+}

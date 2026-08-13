@@ -1,0 +1,19 @@
+"UnlitGeneric"
+{
+	$basetexture "models/oakman/deadspace/holo_text/wait_officer"
+	$translucent 1
+	$model 1
+
+
+	Proxies
+	{
+		"TextureScroll"
+		{
+		"Texturescrollvar" "$basetexturetransform"
+		"Texturescrollrate" 0.1
+		"texturescrollangle" 0
+		}
+ 	}
+}
+
+

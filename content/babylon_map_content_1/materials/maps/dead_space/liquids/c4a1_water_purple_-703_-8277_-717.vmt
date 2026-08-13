@@ -1,0 +1,11 @@
+"patch"
+{
+	"include"		"materials/LIQUIDS/C4A1_WATER_PURPLE.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-703_-8277_-717"
+		"Proxies"
+		{
+		}
+	}
+}

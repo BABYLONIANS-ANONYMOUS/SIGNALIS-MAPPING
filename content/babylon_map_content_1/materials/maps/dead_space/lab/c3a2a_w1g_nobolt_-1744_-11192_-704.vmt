@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/C3A2A_W1G_NOBOLT.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-1744_-11192_-704"
+	}
+}

@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/oakman/deadspace/ds_exit_sign01"
+	$surfaceprop Metal
+
+	$model 1
+}

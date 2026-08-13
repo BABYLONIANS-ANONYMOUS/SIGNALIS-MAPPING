@@ -1,0 +1,12 @@
+UnlitGeneric
+{
+	$tmp "0.0"
+	Proxies
+	{
+		Equals
+		{
+			srcVar1 "$tmp"
+			resultVar "$alpha"
+		}
+	}
+}

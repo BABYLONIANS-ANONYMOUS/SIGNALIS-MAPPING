@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$baseTexture "models\props_rooftop/ACVent04"
+    "$model" 1
+
+}

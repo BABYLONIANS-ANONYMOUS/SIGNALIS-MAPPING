@@ -1,0 +1,11 @@
+"UnlitGeneric"
+{
+	$basetexture "models/oakman/deadspace/holo_text/sign_text_room_elevator"
+	$additive 1
+	$nocull 1
+	$translucent 1
+	$model 1
+
+}
+
+

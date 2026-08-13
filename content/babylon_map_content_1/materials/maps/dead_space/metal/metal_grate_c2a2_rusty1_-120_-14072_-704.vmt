@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/METAL/METAL_GRATE_C2A2_RUSTY1.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c-120_-14072_-704"
+	}
+}

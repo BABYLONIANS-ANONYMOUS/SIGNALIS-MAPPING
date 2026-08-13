@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/PK02/PK02_TRIM04A.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dead_space/c384_5680_-2920"
+	}
+}

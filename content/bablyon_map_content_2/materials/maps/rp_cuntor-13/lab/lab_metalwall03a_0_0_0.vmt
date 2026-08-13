@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/LAB/LAB_METALWALL03A.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/rp_cuntor-13/c0_0_0"
+	}
+}

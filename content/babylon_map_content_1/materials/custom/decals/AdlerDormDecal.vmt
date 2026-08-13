@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/decals/AdlerDormDecal"
+	$translucent 1
+	$decal 1
+	$decalscale ".15"
+}

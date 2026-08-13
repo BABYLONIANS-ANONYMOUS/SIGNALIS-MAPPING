@@ -1,0 +1,25 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"	"models\props_residue/c2a4a_console01_bits"
+	"$bumpmap"	"models\props_residue/c2a4a_console01_bits_nm"
+	"$model"			"1"
+	"$surfaceprop"			"metal"
+	"$envmap"			"env_cubemap"
+	"$normalmapalphaenvmapmask"	"1"	
+   	"$envmaptint"			"[.2 .2 .2]"
+	"$envmapsaturation"		"0.15"
+"$selfillum"	"1"
+"$phong" "1"
+"$phongexponent" "80"
+"$phongboost" "5"
+"$phongfresnelranges"	"[0.2 .5 1.6]"
+"$phongalbedotint" "1"
+"$PhongWarpTexture"	"models\props_am\am_ams_phongwarp"
+
+
+// Rim lighting parameters
+"$rimlight" "1"
+"$rimlightexponent" "25"
+"$rimlightboost" "0.25"
+  
+}

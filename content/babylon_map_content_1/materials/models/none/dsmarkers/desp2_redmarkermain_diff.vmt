@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"			"Models\None\DSMarkers\DeSp2_RedMarkerMain_Diff"
+	"$bumpmap"			"Models\None\DSMarkers\DeSp2_RedMarkerMain_Norm"	
+	"$model"				"1"
+                "$nocull"			"1"
+
+	"$envmap"                 "Models\None\DSMarkers\Nonedefaultcubemap"
+                  $envmaptint "[1 0 0]"
+                  $envmapmaskscale "0.1"
+                  $selfillum_envmapmask_alpha "1"
+                  $envmapcontrast "1"
+                  $envmapfresnel "1"
+
+	"$phong" "1"
+	"$phongexponent" "1"
+	"$phongboost"	"2"
+	"$phongfresnelranges"	"[0.5 1.3 1]"
+	"$phongwarptexture"		"Models\None\DSMarkers\NoneMarkerMainSpecmap"
+	"$phongexponenttexture"                       "Models\None\DSMarkers\DeSp2_RedMarkerMain_Spec"
+}

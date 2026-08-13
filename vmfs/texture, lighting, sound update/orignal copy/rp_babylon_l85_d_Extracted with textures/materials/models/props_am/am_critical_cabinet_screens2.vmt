@@ -1,0 +1,38 @@
+"VertexLitGeneric"
+{
+	"$basetexture" 					"models\props_am\am_critical_cabinet_screens2"
+	"$selfillum" 					"1"
+	"$surfaceprop" 					"glass"
+	
+//	"$envmap" 						"env_cubemap"
+//	"$envmaptint" 					"[.07 .07 .1]"
+//	"$envmapcontrast" 				"1"
+
+//	"$phong" 						"1"
+//	"$phongexponent" 				"12"
+//	"$PhongWarpTexture"				"models\props_am\am_ams_phongwarp"
+//	"$phongboost" 					"8"
+//	"$phongfresnelranges"			"[.6 0.8 2]"
+//	"$phongalbedotint" 				"1"
+
+//	"$lightwarptexture"				"models\props_am\am_ams_lightwarp"
+
+	"$rimlight" 					"1"
+	"$rimlightexponent" 			"25"
+	"$rimlightboost" 				"0.5"
+	
+	"$model" 						"1"
+
+//TEXTURE ANIAMTION/SCROLL
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$baseTextureTransform"	
+			"texturescrollrate" ".70"
+			"texturescrollangle" "0"
+		}
+	}
+
+}

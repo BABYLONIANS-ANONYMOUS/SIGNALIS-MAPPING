@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$basetexture "Models/props_gasworks/train_signalbox"
+$surfaceprop default
+    "$model" 1
+}

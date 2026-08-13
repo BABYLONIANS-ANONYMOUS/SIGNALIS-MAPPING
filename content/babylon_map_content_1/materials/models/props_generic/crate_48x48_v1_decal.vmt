@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"			"models\props_generic/crate_48x48_v1_decal"
+	"$bumpmap"				"models\props_generic/crate_48x48_v1_normals"
+	"$surfaceprop" 			"wood"
+	
+	"$phong" 				"1"
+	"$phongexponent"		"25"
+	"$phongboost"			"1.0"
+	"$phongfresnelranges"	"[0.5 2 1]"
+
+	"%keywords" 			"bms,crate"
+    "$model" 				"1"
+}

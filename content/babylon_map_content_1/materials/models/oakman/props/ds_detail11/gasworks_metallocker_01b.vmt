@@ -1,0 +1,9 @@
+"vertexlitgeneric"
+{
+    "$basetexture" "custom/Bathroomstallwalls"
+    "$surfaceprop" "metal"
+        $detailscale 3
+        $detailblendfactor .50
+        $detailblendmode 0
+	"%keywords" "bms"
+}

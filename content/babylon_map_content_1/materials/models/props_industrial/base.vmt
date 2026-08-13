@@ -1,0 +1,28 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\props_industrial\base"
+	"$bumpmap" "models\props_industrial\base_nm"
+	"$model"			"1"
+	"$surfaceprop"			"metal"
+	//"$envmap"			"env_cubemap"
+	"$normalmapalphaenvmapmask"	"1"	
+   	"$envmaptint"			"[.2 .2 .2]"
+	"$envmapsaturation"		"0.15"
+"$phong" "1"
+"$phongexponent" "40"
+"$phongboost" "2"
+"$phongfresnelranges"	"[0.2 .5 1.6]"
+"$phongalbedotint" "1"
+"$PhongWarpTexture"	"models\props_am\am_ams_phongwarp"
+
+
+// Rim lighting parameters
+"$rimlight" "1"
+"$rimlightexponent" "25"
+"$rimlightboost" "0.25"
+
+  "$detail" "detail\bm_concrete_detail_02"
+	"$detailscale" "2"
+	"$detailblendfactor" .5
+	"$detailblendmode" 0
+}

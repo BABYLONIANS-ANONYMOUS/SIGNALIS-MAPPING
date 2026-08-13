@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"			"Models\None\DSMarkers\DeSp2_RedMarkerUnderBl_Diff"
+	"$bumpmap"			"Models\None\DSMarkers\DeSp2_RedMarkerSprawl_Norm"	
+	"$model"				"1"
+                "$nocull"			"1"
+
+	"$phong" "1"
+	"$phongexponent" "1"
+	"$phongboost"	"2"
+	"$phongfresnelranges"	"[1 1 1]"
+	"$phongwarptexture"		"Models\None\DSMarkers\NoneMarkerThirdSpecmap"
+	"$phongexponenttexture"                       "Models\None\DSMarkers\DeSp2_RedMarkerSprawl_Spec"
+
+	$detail 					"Models\None\DSMarkers\DeSp2_RedMarkerUnderBl_Emis"
+    $detailscale 				1
+   	$detailblendfactor 			1.25
+   	$detailblendmode			5
+}

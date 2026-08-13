@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"		"lab\labcountertop"
+	"%keywords"		"bms,c1a0"
+	"$envmap"		"env_cubemap"
+	"$envmaptint"		"[.1 .1 .1]"
+	"$envmapsaturation"		"0.900000"
+	"$detail"		"detail\metal_detail_01"
+	"$detailscale"		"6"
+	"$detailblendfactor"		"0.400000"
+	"$detailblendmode"		"0"
+	"$model"		"1"
+}

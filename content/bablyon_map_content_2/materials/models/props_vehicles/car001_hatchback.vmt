@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture models/props_vehicles/car001_hatchback
+	$envmap env_cubemap
+	$envmapmask models/props_vehicles/car001_mask
+}

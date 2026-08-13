@@ -1,0 +1,6 @@
+{
+  "title": "Babylon Map Content 2",
+  "type": "ServerContent",
+  "tags": ["roleplay", "scenic"],
+  "ignore": ["*.psd", "*.bak*", "*.sw.vtx"]
+}

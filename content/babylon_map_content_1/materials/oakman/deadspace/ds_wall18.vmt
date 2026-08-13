@@ -1,0 +1,6 @@
+LightmappedGeneric
+{
+	$basetexture "oakman/deadspace/ds_wall18_Albedo"
+	$bumpmap "oakman/deadspace/ds_wall18_Normal"
+	$surfaceprop Metal
+}

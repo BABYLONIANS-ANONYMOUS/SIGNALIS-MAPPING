@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "custom/reception"
+	"$surfaceprop" "glass"
+	"$translucent" 1
+}

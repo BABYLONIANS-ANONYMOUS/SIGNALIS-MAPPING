@@ -1,0 +1,9 @@
+"LightmappedGeneric"
+{
+	"$basetexture"					"metal\CSREV_GrateDrain"
+	"$surfaceprop"					"metal"
+	"$alphatest"					"1"
+	"$alphatestreference" 			"0.1"
+	
+	"%keywords"						"CSREV, bms"
+}

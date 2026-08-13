@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$baseTexture"		"metal3"
+	"$halflambert"		"1"
+	"$phongexponent"		"150"
+	"$phongboost"		"2"
+	"$phongfresnelranges"		"[.5 .8 1]"
+	"$model"		"1"
+}
