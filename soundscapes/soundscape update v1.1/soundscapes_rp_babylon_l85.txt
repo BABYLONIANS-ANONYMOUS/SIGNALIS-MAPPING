@@ -1,0 +1,1079 @@
+babylon.commandararcorridor
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 0
+		wave ambient/atmosphere/pipe1.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 1
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 2
+		wave ambient/tones/pipes.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/atmosphere/quiet_cellblock_amb.wav
+	}
+}
+babylon.command.tram
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambient/wind/wind_tunnel1.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 80
+		position 1
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 2
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.hanger.bay
+{
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/tones/garage.wav
+	}
+	playrandom
+	{
+		time 50,190
+		volume 0.12,0.25
+		pitch 92,106
+
+		rndwave
+		{
+			wave ambient/atmosphere/metallic1.wav
+			wave ambient/atmosphere/metallic2.wav
+		}
+	}
+}
+babylon.hanger.bay.entrance
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient/atmosphere/indoor1.wav
+	}
+}
+babylon.elevator.shaft
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.15
+		wave ambient/atmosphere/elev_shaft1.wav
+	}
+	playrandom
+	{
+		time 25,35
+		volume 0.1,0.12
+		pitch 90,110
+
+		rndwave
+		{
+			wave ambient/materials/metal_stress1.wav
+			wave ambient/materials/metal_stress2.wav
+			wave ambient/materials/metal_stress3.wav
+			wave ambient/materials/metal_stress4.wav
+			wave ambient/materials/metal_stress5.wav
+		}
+	}
+}
+babylon.hanger.bay.waiting
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.3
+		pitch 80
+		wave ambient/atmosphere/indoor2.wav
+	}
+}
+babylon.hanger.bay.reception
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		pitch 80
+		wave ambient/atmosphere/indoor2.wav
+	}
+}
+babylon.workshop.hanger.hall
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.3
+		wave ambient/atmosphere/underground_hall_loop1.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 0
+		wave ambient/machines/electrical_hum_2.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 1
+		wave ambient/machines/electrical_hum_2.wav
+	}
+}
+babylon.tram.sektor.e
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambience/wind1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 1
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.workshop.hallway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.1
+		wave ambient/tones/garage.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 0
+		wave ambient/machines/electrical_hum_2.wav
+	}
+}
+babylon.workshop
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.4
+		wave ambient/tones/garage.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		position 0
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		position 1
+		wave ambient/machines/fluorescent_hum_1.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 2
+		wave ambient/machines/electrical_hum_2.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.workshop.server.room
+{
+	dsp 0
+	playrandom
+	{
+		time 20,60
+		volume 0.15
+		pitch 95,105
+		position 0
+
+		rndwave
+		{
+			wave bms_ambience\machine_ambience\m_ambience_vent1.wav
+		}
+	}
+	playrandom
+	{
+		time 20,60
+		volume 0.15
+		pitch 95,105
+		position 2
+
+		rndwave
+		{
+			wave ambient\tones\equip4.wav
+		}
+	}
+	playrandom
+	{
+		time 20,60
+		volume 0.15
+		pitch 95,105
+		position 3
+
+		rndwave
+		{
+			wave ambient\tones\equip1.wav
+		}
+	}
+	playlooping
+	{
+		volume 0.75
+		pitch 100
+		position 4
+		wave custom\signalis_sounds\computersounds.wav
+	}
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+
+}
+babylon.generators.hallway
+{
+	playlooping
+	{
+		volume 0.20
+		pitch 80
+		wave ambient\machines\combine_shield_loop3.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.15
+		pitch 95,100
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.generators.hallway.deeper
+{
+	playlooping
+	{
+		volume 0.35
+		pitch 85
+		wave ambient\machines\combine_shield_loop3.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.15
+		pitch 95,100
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+
+}
+babylon.generators.room.before
+{
+	playlooping
+	{
+		volume 0.45
+		pitch 100
+		wave ambient\machines\combine_shield_loop3.wav
+	}
+}
+babylon.generators.room
+{
+	playlooping
+	{
+		volume 0.60
+		pitch 100
+		wave ambient\machines\combine_shield_loop3.wav
+	}
+}
+babylon.tram.underbellyall
+{
+	playlooping
+	{
+		volume 0.35
+		pitch 100
+		wave ambience\mechwhine.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\wind\wind_tunnel1.wav
+	}
+	playrandom
+	{
+		time 100,250
+		volume 0.25
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\misc\metal_str4.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.commandararcorridor2
+{
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 0
+		wave ambient\machines\fluorescent_hum_2.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 1
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		position 2
+		wave ambient\atmosphere\pipe1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 3
+		wave ambient\machines\transformer_loop.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 4
+		wave ambient/machines/electrical_hum_2.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 5
+		wave bms_objects\hum\hum2.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.crew.arar.corridor
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 0
+		wave ambient/atmosphere/pipe1.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 1
+
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.3
+		pitch 100
+		position 2
+		wave ambient/tones/pipes.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/atmosphere/quiet_cellblock_amb.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.bathroom
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient\tones\roomtone3.wav
+	}
+}
+babylon.sektor.e.maintainance
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		position 0
+		soundlevel SNDLVL_65dB
+		wave ambient/machines/power_transformer_loop_2.wav
+	}
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		position 1
+		soundlevel SNDLVL_70dB
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		position 2
+		soundlevel SNDLVL_70dB
+		wave bms_objects\hum\hum2.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.tram.maintainance
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		wave ambient\tones\garage.wav
+	}
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		position 0
+		soundlevel SNDLVL_70dB
+		wave ambient/machines/power_transformer_loop_2.wav
+	}
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		position 1
+		soundlevel SNDLVL_70dB
+		wave ambient/machines/power_transformer_loop_1.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.maintenance.to.medical1
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.30
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.25
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.maintenance.to.medical2
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\materials\metal_stress5.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.engineering.tram
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 1
+		wave ambience/wind1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.engineering.tram.underbelly.access
+{
+	dsp 0
+	
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+}
+babylon.room.outside.server.room
+{
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave custom\signalis_sounds\computersounds.wav
+	}
+}
+babylon.engine.room.hallway
+{
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+}
+babylon.lab.medical.hallways
+{
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+}
+babylon.lab
+{
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+}
+babylon.full.lab
+{
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+}
+babylon.tram.sektor.d
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambience/wind1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 1
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.tram.sektor.c
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambience/wind1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 1
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.hydro.tram
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 0
+		wave ambience/wind1.wav
+	}
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		position 1
+		wave ambience/mechwhine.wav
+	}
+}
+babylon.hydro.entrance
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+}
+babylon.hydro.entrance.actual
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.2
+		wave ambient\forest_night.wav
+	}
+	playlooping
+	{
+		volume 0.2
+		wave ambient/atmosphere/indoor2.wav
+	}
+}
+babylon.hydro.actual
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.3
+		wave ambient\forest_night.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		wave ambient\levels\coast\antlion_hill_ambient2.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		wave ambient\levels\forest\frogs_loop1.wav
+	}
+	playrandom
+	{
+		time 45,50
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave ambient\levels\forest\chicka3.wav
+			wave ambient\levels\forest\dist_birds2.wav
+			wave ambient\levels\forest\squeek1.wav
+			wave ambient\levels\forest\buzz1.wav
+		}
+	}
+}
+babylon.medical.wing
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\machines\lab_loop1.wav
+	}
+}
+babylon.cafe.hallway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.10
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+}
+babylon.cafe
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.35
+		pitch 100
+		wave ambient\tones\roomtone1.wav
+	}
+}
+babylon.atrium
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\atmosphere\engine_room.wav
+	}
+	playlooping
+	{
+		volume 0.05
+		pitch 100
+		wave ambience\mechwhine.wav
+	}
+}
+babylon.atrium.hallway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.10
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+}
+babylon.admin.hallway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient\tones\roomtone1.wav
+	}
+}
+babylon.server.room
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.5
+		pitch 100
+		wave custom\signalis_sounds\computersounds.wav
+	}
+}
+babylon.dorms
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\atmosphere\quiet_cellblock_amb.wav
+	}
+}
+babylon.laundry
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient\atmosphere\laundry_amb.wav
+	}
+	playlooping
+	{
+		volume 0.05
+		pitch 100
+		wave bms_objects\hum\hum2.wav
+	}
+}
+babylon.ship.underbelly
+{
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambience\mechwhine.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\wind\wind_tunnel1.wav
+	}
+	playrandom
+	{
+		time 100,250
+		volume 0.10
+		pitch 95,105
+		
+		rndwave
+		{
+			wave maps\dead_space\ambient\metal_shriek_sharp_1.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_6.wav
+			wave maps\dead_space\ambient\metal_lrg_reverb_3.wav
+			wave ambient\materials\metal4.wav
+			wave ambient\misc\metal_str4.wav
+			wave ambient\misc\metal_str5.wav
+		}
+	}
+}
+babylon.armory
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave bms_objects\hum\hum2.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/atmosphere/quiet_cellblock_amb.wav
+	}
+}
+babylon.med.to.cafe.hallway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.15
+		pitch 100
+		wave bms_objects\hum\hum2.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/atmosphere/quiet_cellblock_amb.wav
+	}
+}
+babylon.medical.backway
+{
+	dsp 0
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave ambient\atmosphere\indoor2.wav
+	}
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		wave bms_objects\hum\hum2.wav
+	}
+	playlooping
+	{
+		volume 0.25
+		pitch 100
+		wave ambient/atmosphere/quiet_cellblock_amb.wav
+	}
+	playlooping
+	{
+		volume 0.20
+		pitch 100
+		position 0
+		soundlevel SNDLVL_80dB
+		wave ambience\mechwhine.wav	
+	}
+}
