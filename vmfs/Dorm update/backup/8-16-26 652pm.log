@@ -1,0 +1,170 @@
+
+
+
+materialPath: H:\SteamLibrary\steamapps\common\GarrysMod\garrysmod\materials
+Loading H:\gmod\map\vmfs\Dorm update\backup\8-16-26 652pm.vmf
+Patching WVT material: maps/8-16-26 652pm/nature/blendtoxictoxic004a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 716 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing H:\gmod\map\vmfs\Dorm update\backup\8-16-26 652pm.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/xen_sky_5*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (3002731 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Compacting texture/material tables...
+Reduced 12191 texinfos to 7162
+Reduced 993 texdatas to 898 (48582 bytes to 45057)
+Writing H:\gmod\map\vmfs\Dorm update\backup\8-16-26 652pm.bsp
+17 seconds elapsed
+
+
+
+32 threads
+reading h:\gmod\map\vmfs\dorm update\backup\8-16-26 652pm.bsp
+reading h:\gmod\map\vmfs\dorm update\backup\8-16-26 652pm.prt
+4675 portalclusters
+9933 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (1)
+Optimized: 2745 visible clusters (0.48%)
+Total clusters visible: 576825
+Average clusters visible: 123
+Building PAS...
+Average clusters audible: 277
+visdatasize:548869  compressed from 5535200
+writing h:\gmod\map\vmfs\dorm update\backup\8-16-26 652pm.bsp
+1 second elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading h:\gmod\map\vmfs\dorm update\backup\8-16-26 652pm.bsp
+BuildFacelights:     0...1...
+WARNING: Too many light styles on a face at (1452.000000, 9300.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9556.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9480.000000, 248.000000)
+
+WARNING: Too many light styles on a face at (1452.000000, 9303.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1608.000000, 9303.000000, 320.500000)
+
+WARNING: Too many light styles on a face at (1500.000000, 9303.000000, 248.500000)
+
+WARNING: Too many light styles on a face at (1692.000000, 9303.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9240.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9262.000000, 288.000000)
+
+WARNING: Too many light styles on a face at (1732.000000, 9559.000000, 248.000000)
+2...3..
+WARNING: Too many light styles on a face at (1452.000000, 9208.000000, 217.000000)
+
+WARNING: Too many light styles on a face at (1735.000000, 9208.000000, 304.000000)
+
+WARNING: Too many light styles on a face at (1592.000000, 9130.000000, 320.000000)
+
+WARNING: Too many light styles on a face at (1449.000000, 9160.000000, 304.000000)
+.4...5...6...7..
+WARNING: Too many light styles on a face at (4052.000000, -14216.000000, -6015.000000)
+
+WARNING: Too many light styles on a face at (2829.157227, -13522.342773, -6015.000000)
+.8...9...
+WARNING: Too many light styles on a face at (1500.000000, 9306.000000, 308.500000)
+10 (14)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 1338682710, max 4306
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (2)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.4085 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (9)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                 250/4096        12000/196608   ( 6.1%) 
+brushes               8511/65535      102132/786420   (13.0%) 
+brushsides           60253/655350     482024/5242800  ( 9.2%) 
+planes               28136/65536      562720/1310720  (42.9%) 
+vertexes             58347/65536      700164/786432   (89.0%) VERY FULL!
+nodes                14063/65536      450016/2097152  (21.5%) 
+texinfos              7162/16384      515664/1179648  (43.7%) 
+texdata                898/8192        28736/262144   (11.0%) 
+dispinfos               12/0            2112/0        ( 0.0%) 
+disp_verts             972/0           19440/0        ( 0.0%) 
+disp_tris             1536/0            3072/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples       20248/0           20248/0        ( 0.0%) 
+faces                35523/65536     1989288/3670016  (54.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces            13728/65536      768768/3670016  (20.9%) 
+leaves               14314/65536      458048/2097152  (21.8%) 
+leaffaces            40658/65536       81316/131072   (62.0%) 
+leafbrushes          16786/65536       33572/131072   (25.6%) 
+areas                   12/1024           96/8192     ( 1.2%) 
+surfedges           219010/512000     876040/2048000  (42.8%) 
+edges               132505/256000     530020/1024000  (51.8%) 
+LDR worldlights       2127/8192       187176/720896   (26.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips           3367/32768       33670/327680   (10.3%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         57486/65536      114972/131072   (87.7%) VERY FULL!
+cubemapsamples         283/1024         4528/16384    (27.6%) 
+overlays                 9/8192         3168/2883584  ( 0.1%) 
+LDR lightdata         [variable]    217485364/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      548869/16777216 ( 3.3%) 
+entdata               [variable]     1806359/4194304  (43.1%) 
+LDR ambient table    14314/65536       57256/262144   (21.8%) 
+HDR ambient table    14314/65536       57256/262144   (21.8%) 
+LDR leaf ambient     22921/65536      641788/1835008  (35.0%) 
+HDR leaf ambient     14314/65536      400792/1835008  (21.8%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]      348792/0        ( 0.0%) 
+static prop count     4267/16384           0/0        (26.0%) 
+pakfile               [variable]    21342795/0        ( 0.0%) 
+physics               [variable]     3002731/4194304  (71.6%) 
+physics terrain       [variable]        2318/1048576  ( 0.2%) 
+
+Level flags = 0
+
+Total triangle count: 92910
+Writing h:\gmod\map\vmfs\dorm update\backup\8-16-26 652pm.bsp
+42 seconds elapsed
+
